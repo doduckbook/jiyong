@@ -1,0 +1,13 @@
+{
+  "color": 1752220,
+  "ownerID": "730721565796204615",
+  "token": "MTM1MzY5NzY3Mzg0MDE2ODk4Mg.GNVjk1.E4x4GL9_szqo4dlQs-dfnGnAWrUSOPZfWSH968",
+  "prefix": "!",
+  "youtube": {
+    "apiKey": "AIzaSyAIUa1aP2qC9AjwXD4oxQIYHTK-FYk1o8A"
+  },
+  "spotify": {
+    "clientId": "b0341c8ea19744b692cbf83e8afaed37",
+    "clientSecret": "bdc704a263d643eba174205243539822"
+  }
+}
